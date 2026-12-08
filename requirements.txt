@@ -1,4 +1,4 @@
-deepeval==4.2.8
+deepeval==4.3.7
 pytest==8.3.3
 pytest-xdist==3.8.0
 anthropic==1.5.0
